@@ -1,0 +1,198 @@
+<!--?php
+require_once ('connect.php');
+//include ('search.php');
+
+?-->
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cake Shop</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+        integrity="sha512-iecdLmaskl7CVkqkXNQ/ZH/XLlvWZOJyj7Yy7tcenmpD1ypASozpmT/E0iPtmFIB46ZmdtAc9eNBvH0H/ZpiBw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@10/swiper-bundle.min.css" />
+    <link rel="stylesheet" href="style.css">
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.6.4/jquery.min.js"></script>
+</head>
+
+<body>
+
+    <?php
+    include 'header.php';
+    ?>
+    <div class="progress_wrapper">
+        <span class="progress_bar"></span>
+    </div>
+
+    <section class="home" id="home">
+        <div class="hcontent">
+            <h3>Delicious Cakes</h3>
+            <p>Where Dreams Become Desserts</p>
+            <a href="#product" class="btn">Shop Now</a>
+        </div>
+    </section>
+
+
+    <!--<figure class="card">
+        <img src="cake/pastry/fudgebro.png" alt="" class="card_image">
+        <figcaption class="card_body">
+            <div>
+                <h2 class="card_cat">
+                    Fudgy Brownie Cake
+                </h2>
+                <p class="card_author">
+                    Rs150
+                </p>
+            </div>
+            <a href="#" class="card_button">Add To Cart</a>
+        </figcaption>
+    </figure>-->
+
+
+
+    <section class="about" id="about">
+        <h1 class="heading">
+            <span>About</span> Us
+        </h1>
+        <div class="row">
+            <div class="image">
+                <img src="cake/about.jpeg" alt="">
+            </div>
+            <div class="content">
+                <h3>What makes our cakes special?</h3>
+                <h6>Lorem ipsum dolor sit amet consectetur, adipisicing elit. </h6>
+                <h6>Assumenda similique iste quis ut esse cupiditate laborum. </h6>
+                <h6>Quisquam magni expedita perspiciatis.</h6>
+                <a class="btn">Learn More</a>
+            </div>
+        </div>
+    </section>
+
+    <?php
+    require_once "products.php";
+    ?>
+
+    <section class="contact" id="contact">
+        <h1 class="heading"><span>Contact</span> Us</h1>
+        <div class="row">
+            <iframe class="map"
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d15076.897779634186!2d72.83042474907167!3d19.14165021322098!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3be7b63aceef0c69%3A0x2aa80cf2287dfa3b!2sJogeshwari%20West%2C%20Mumbai%2C%20Maharashtra%20400047!5e0!3m2!1sen!2sin!4v1690708958685!5m2!1sen!2sin"
+                width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade"></iframe>
+            <form action="" method="post">
+                <h3>Get In Touch</h3>
+                <div class="inputBox">
+                    <span class="fas fa-user"></span>
+                    <input type="text" placeholder="Name" required>
+                </div>
+                <div class="inputBox">
+                    <span class="fas fa-envelope"></span>
+                    <input type="email" placeholder="Email" required>
+                </div>
+                <div class="inputBox">
+                    <span class="fas fa-phone"></span>
+                    <input type="text" placeholder="Number" required>
+                </div>
+                <input type="submit" value="Contact Now" class="btn">
+            </form>
+        </div>
+    </section>
+
+    <section class="blog" id="blog">
+        <h1 class="heading">Our <span>Blogs</span></h1>
+        <div class="swiper blog-row">
+            <div class="swiper-wrapper">
+                <div class="swiper-slide box">
+                    <div class="img">
+                        <img src="cake/blog1.jpg" alt="">
+                    </div>
+                    <div class="blog-content">
+                        <h3>Things you should know about cakes</h3>
+                        <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Assumenda earum praesentium at!
+                            Amet dolore voluptatum ut perspiciatis ipsum.
+                        </p>
+                        <div class="ordernow">
+                            <a class="orderbtn">Read More</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="swiper-slide box">
+                    <div class="img">
+                        <img src="cake/blog3.jpg" alt="">
+                    </div>
+                    <div class="blog-content">
+                        <h3>Moist And Fudgy Chocolate Cake Receipe</h3>
+                        <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Assumenda earum praesentium at!
+                            Amet dolore voluptatum ut perspiciatis ipsum.
+                        </p>
+                        <div class="ordernow">
+                            <a class="orderbtn">Read More</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="swiper-slide box">
+                    <div class="img">
+                        <img src="cake/blog2.jpg" alt="">
+                    </div>
+                    <div class="blog-content">
+                        <h3>Perfect Buttercream Frosting Receipe</h3>
+                        <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Assumenda earum praesentium at!
+                            Amet dolore voluptatum ut perspiciatis ipsum.
+                        </p>
+                        <div class="ordernow">
+                            <a class="orderbtn">Read More</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="swiper-slide box">
+                    <div class="img">
+                        <img src="cake/blog4.jpg" alt="">
+                    </div>
+                    <div class="blog-content">
+                        <h3>Things you should know about cakes</h3>
+                        <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Assumenda earum praesentium at!
+                            Amet dolore voluptatum ut perspiciatis ipsum.
+                        </p>
+                        <div class="ordernow">
+                            <a class="orderbtn">Read More</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="swiper-pagination"></div>
+        </div>
+    </section>
+
+
+    <section class="footer">
+        <div class="share">
+            <a href="#" class="fab fa-facebook-f" title="Facebook"></a>
+            <a href="#" class="fab fa-twitter" title="Twitter"></a>
+            <a href="#" class="fab fa-instagram" title="Instagram"></a>
+            <a href="#" class="fab fa-linkedin" title="LinkedIn"></a>
+            <a href="#" class="fab fa-pinterest" title="Pinterest"></a>
+        </div>
+        <div class="links">
+            <a href="home.php">Home</a>
+            <a href="#about">About</a>
+            <a href="#product">Shop</a>
+            <a href="#">Review</a>
+            <a href="#blog">Blog</a>
+            <a href="#contact">Contact</a>
+        </div>
+        <div class="credit">
+
+            <h4>All Rights Reserved</h4>
+
+        </div>
+    </section>
+
+
+    <script src="https://cdn.jsdelivr.net/npm/swiper@10/swiper-bundle.min.js"></script>
+    <script src="script.js"></script>
+</body>
+
+</html>
